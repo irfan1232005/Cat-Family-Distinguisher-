@@ -1,0 +1,27 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Raw dataset
+dataset/raw/*.zip
+dataset/raw/extracted/
+
+# Processed data
+dataset/processed/
+
+# Model weights
+models/*.pt
+models/*.pth
+models/*.h5
+models/*.keras
+
+# System files
+.DS_Store
+Thumbs.db
