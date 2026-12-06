@@ -52,7 +52,7 @@ Felid-Classification/
 - [x] Image dimension analysis
 - [x] Image format analysis
 - [x] Corrupted image inspection
-- [ ] Image preprocessing
+- [x] Image preprocessing
 - [ ] Feature extraction
 - [ ] Traditional machine learning models
 - [ ] CNN implementation
