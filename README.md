@@ -53,8 +53,8 @@ Felid-Classification/
 - [x] Image format analysis
 - [x] Corrupted image inspection
 - [x] Image preprocessing
-- [ ] Feature extraction
-- [ ] Traditional machine learning models
+- [x] Feature extraction
+- [x] Traditional machine learning models
 - [ ] CNN implementation
 - [ ] Transfer learning
 - [ ] Model evaluation
