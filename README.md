@@ -55,7 +55,7 @@ Felid-Classification/
 - [x] Image preprocessing
 - [x] Feature extraction
 - [x] Traditional machine learning models
-- [ ] CNN implementation
+- [x] CNN implementation
 - [ ] Transfer learning
 - [ ] Model evaluation
 
